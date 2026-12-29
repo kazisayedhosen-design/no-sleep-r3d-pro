@@ -1,0 +1,458 @@
+[
+  {
+    "startFrame": 0,
+    "endFrame": 33,
+    "text": "আজ থেকে পৃথিবীর",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 33,
+    "endFrame": 60,
+    "text": "কেউ আর ঘুমাতে",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 60,
+    "endFrame": 83,
+    "text": "না পারলে কী",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 83,
+    "endFrame": 95,
+    "text": "হইতো?",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 99,
+    "endFrame": 136,
+    "text": "প্রথম ২৪ ঘণ্টায়",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 136,
+    "endFrame": 175,
+    "text": "আপনি ভাববেন, ওরে",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 175,
+    "endFrame": 189,
+    "text": "বাবা!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 189,
+    "endFrame": 221,
+    "text": "দিনে ৮ ঘণ্টা",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 221,
+    "endFrame": 257,
+    "text": "ফ্রি সময় পাইছি!",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 257,
+    "endFrame": 280,
+    "text": "পুরাই বস!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 284,
+    "endFrame": 316,
+    "text": "কিন্তু ৪৮ ঘণ্টার",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 316,
+    "endFrame": 344,
+    "text": "মাথায় আসল খেলা",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 344,
+    "endFrame": 355,
+    "text": "শুরু!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 355,
+    "endFrame": 387,
+    "text": "আপনার ব্রেন হঠাৎ",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 387,
+    "endFrame": 443,
+    "text": "মাইক্রো-স্লিপে ঢুইকা যাইব।",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 443,
+    "endFrame": 473,
+    "text": "চোখ খোলা রাইখাই",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 473,
+    "endFrame": 507,
+    "text": "২ সেকেন্ডের জন্য",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 507,
+    "endFrame": 530,
+    "text": "আপনি গায়েব!",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 534,
+    "endFrame": 555,
+    "text": "৭২ ঘণ্টা পর",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 555,
+    "endFrame": 581,
+    "text": "তো পুরাই মাথা",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 581,
+    "endFrame": 593,
+    "text": "নষ্ট!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 593,
+    "endFrame": 640,
+    "text": "রাস্তার রিকশারে দেখবেন",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 640,
+    "endFrame": 678,
+    "text": "দানব, দেয়ালের ছায়া",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 678,
+    "endFrame": 707,
+    "text": "আপনার সাথে কথা",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 707,
+    "endFrame": 716,
+    "text": "কইব।",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 716,
+    "endFrame": 763,
+    "text": "পুরো শহর হ্যালুসিনেশনে",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 763,
+    "endFrame": 787,
+    "text": "ডুইবা যাইব!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 790,
+    "endFrame": 819,
+    "text": "৪ দিনের মাথায়",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 819,
+    "endFrame": 874,
+    "text": "ডাক্তার, পাইলট, ড্রাইভার,",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 874,
+    "endFrame": 912,
+    "text": "সবাইয়ের মাথা আউলা!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 912,
+    "endFrame": 950,
+    "text": "হাসপাতাল ভইরা যাইব",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 950,
+    "endFrame": 1011,
+    "text": "অ্যাক্সিডেন্টে, ফ্যাক্টরি আর",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1011,
+    "endFrame": 1037,
+    "text": "অফিস সব তালা!",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 1041,
+    "endFrame": 1072,
+    "text": "এখন কইবেন, ভাই,",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 1072,
+    "endFrame": 1097,
+    "text": "কড়া কফি মাইরা",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 1097,
+    "endFrame": 1121,
+    "text": "দিলেই তো ঘুম",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1121,
+    "endFrame": 1135,
+    "text": "পালায়!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1135,
+    "endFrame": 1161,
+    "text": "দাঁড়ান মামা!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1161,
+    "endFrame": 1194,
+    "text": "কফি শুধু ব্রেনের",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 1194,
+    "endFrame": 1234,
+    "text": "অ্যালার্ম বন্ধ করে,",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1234,
+    "endFrame": 1269,
+    "text": "ময়লা পরিষ্কার করে",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 1269,
+    "endFrame": 1276,
+    "text": "না!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1280,
+    "endFrame": 1304,
+    "text": "আসলে ঘুমের সময়",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 1304,
+    "endFrame": 1333,
+    "text": "আপনার ব্রেন একটা",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1333,
+    "endFrame": 1363,
+    "text": "গোপন ওয়াশিং মেশিন",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 1363,
+    "endFrame": 1375,
+    "text": "চালায়।",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1375,
+    "endFrame": 1400,
+    "text": "সারা দিনের জমে",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 1400,
+    "endFrame": 1434,
+    "text": "থাকা বিষাক্ত টক্সিন",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 1434,
+    "endFrame": 1459,
+    "text": "ধুইয়া সাফ করে!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1462,
+    "endFrame": 1483,
+    "text": "৭ দিন ঘুম",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1483,
+    "endFrame": 1504,
+    "text": "না হইলে এই",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 1504,
+    "endFrame": 1549,
+    "text": "টক্সিন জইমা ব্রেনের",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 1549,
+    "endFrame": 1596,
+    "text": "সার্কিট ওভারহিট হইয়া",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1596,
+    "endFrame": 1607,
+    "text": "যায়!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1607,
+    "endFrame": 1649,
+    "text": "ইমিউন সিস্টেম বইসা",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 1649,
+    "endFrame": 1693,
+    "text": "পড়ে, সামান্য জ্বরেই",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 1693,
+    "endFrame": 1717,
+    "text": "শরীর কাইত!",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 1720,
+    "endFrame": 1759,
+    "text": "বিজ্ঞানের রেকর্ড কয়,",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1759,
+    "endFrame": 1782,
+    "text": "মানুষ টানা ১১",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 1782,
+    "endFrame": 1806,
+    "text": "দিনের বেশি না",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1806,
+    "endFrame": 1846,
+    "text": "ঘুমাইয়া থাকলে ব্রেনের",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1846,
+    "endFrame": 1887,
+    "text": "তাপমাত্রা আর হার্টবিট",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1887,
+    "endFrame": 1931,
+    "text": "কন্ট্রোলই হারায়া ফালায়!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1935,
+    "endFrame": 1962,
+    "text": "তাই ঘুম কোনো",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 1962,
+    "endFrame": 1994,
+    "text": "আলসেমি না, এটা",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 1994,
+    "endFrame": 2039,
+    "text": "আপনার ব্রেনের প্রতি",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 2039,
+    "endFrame": 2090,
+    "text": "রাতের ফ্রি সার্ভিসিং!",
+    "highlightIndex": 2
+  },
+  {
+    "startFrame": 2094,
+    "endFrame": 2122,
+    "text": "আর পৃথিবীর ঘুম",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 2122,
+    "endFrame": 2157,
+    "text": "গায়েব হইলে, মাত্র",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 2157,
+    "endFrame": 2200,
+    "text": "২ সপ্তাহেই মানবজাতি",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 2200,
+    "endFrame": 2209,
+    "text": "শেষ!",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 2212,
+    "endFrame": 2236,
+    "text": "সত্যি কইরা কন",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 2236,
+    "endFrame": 2260,
+    "text": "তো, আপনি টানা",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 2260,
+    "endFrame": 2280,
+    "text": "কয় ঘণ্টা না",
+    "highlightIndex": 1
+  },
+  {
+    "startFrame": 2280,
+    "endFrame": 2321,
+    "text": "ঘুমাইয়া থাকতে পারছেন?",
+    "highlightIndex": 0
+  },
+  {
+    "startFrame": 2321,
+    "endFrame": 2349,
+    "text": "কমেন্টে জানান!",
+    "highlightIndex": 0
+  }
+]
